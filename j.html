@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #111827;
+            color: #f9fafb;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 7%;
+            background: #0d1423;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #f5a6d0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 15px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #f5a6d0;
+        }
+
+        section {
+            padding: 60px 7%;
+            scroll-margin-top: 75px;
+        }
+
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            border-top: 1px solid #374151;
+            border-bottom: 1px solid #374151;
+            margin: 20px 7%;
+            padding: 65px 0;
+        }
+
+        .hero-text {
+            flex: 1;
+        }
+
+        .welcome {
+            color: #f5a6d0;
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 45px;
+            line-height: 1.3;
+            margin-bottom: 15px;
+        }
+
+        h2 {
+            color: #f5a6d0;
+            margin-bottom: 20px;
+        }
+
+        .hero-text p {
+            font-size: 18px;
+            line-height: 1.7;
+            color: #d1d5db;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #f5a6d0;
+            color: #111827;
+            padding: 15px 35px;
+            margin-top: 25px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #fbc4e0;
+        }
+
+        .hero img {
+            width: 280px;
+            height: 320px;
+            object-fit: cover;
+            border-radius: 20px;
+            border: 3px solid #f5a6d0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 35px;
+        }
+
+        .about-card {
+            background: #202b3d;
+            padding: 30px;
+            border-radius: 20px;
+            line-height: 1.8;
+            text-align: center;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .info-card {
+            background: #202b3d;
+            padding: 30px;
+            border-radius: 20px;
+            transition: 0.3s;
+        }
+
+        .info-card:hover {
+            transform: translateY(-5px);
+            background: #29364a;
+        }
+
+        .info-card .icon {
+            font-size: 30px;
+            color: #f5a6d0;
+            margin-bottom: 15px;
+        }
+
+        .info-card h3 {
+            font-size: 23px;
+            margin-bottom: 12px;
+        }
+
+        .info-card p {
+            color: #d1d5db;
+            line-height: 1.6;
+        }
+
+        .info-card a {
+            color: #f5a6d0;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #0d1423;
+            color: #d1d5db;
+        }
+
+        @media (max-width: 800px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0;
+                font-size: 12px;
+            }
+
+            .hero {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+
+            h1 {
+                font-size: 36px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            .hero img {
+                width: 230px;
+                height: 260px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <div class="logo">MyPortfolio.</div>
+
+        <nav>
+            <a href="#home">HOME</a>
+            <a href="#about">ABOUT</a>
+            <a href="#skills">SKILLS</a>
+            <a href="#projects">PROJECTS</a>
+            <a href="#contact">CONTACT</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <div class="welcome">HELLO, WELCOME!</div>
+
+            <h1>Hi, I'm Mary Joy Ramirez</h1>
+
+            <h2>Student | Future Professional</h2>
+
+            <p>
+                I am a student who loves learning new things,
+                exploring technology, and developing my skills.
+                I always do my best to improve myself and
+                achieve my goals.
+            </p>
+
+            <a href="#about" class="btn">About Me</a>
+        </div>
+
+        <img src="Dream.png" alt="Mary Joy Ramirez">
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-card">
+            <p>
+                Hello! My name is Mary Joy Ramirez.
+                I am a student who enjoys learning new things,
+                discovering new ideas, and improving my abilities.
+                I believe that hard work, patience, and determination
+                can help me achieve my dreams.
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="cards">
+            <div class="info-card">
+                <div class="icon">&lt;/&gt;</div>
+                <h3>HTML & CSS</h3>
+                <p>
+                    I am learning how to create and design
+                    simple and attractive webpages.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <div class="icon">&#9733;</div>
+                <h3>Teamwork</h3>
+                <p>
+                    I can cooperate with others, share ideas,
+                    and contribute to school activities.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <div class="icon">&#9998;</div>
+                <h3>Creativity</h3>
+                <p>
+                    I enjoy expressing my ideas and creating
+                    projects in my own way.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <div class="icon">&#128218;</div>
+                <h3>Problem Solving</h3>
+                <p>
+                    I am willing to learn from mistakes
+                    and find ways to solve problems.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="cards">
+            <div class="info-card">
+                <div class="icon">&#128196;</div>
+                <h3>Project 1</h3>
+                <p>
+                    My school project where I apply
+                    what I have learned and develop
+                    my skills.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <div class="icon">&#128187;</div>
+                <h3>Project 2</h3>
+                <p>
+                    My personal portfolio website
+                    created using HTML and CSS.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="info-card">
+            <h3>Get in Touch!</h3>
+
+            <p>
+                Thank you for visiting my portfolio.
+                Feel free to contact me through my email.
+            </p>
+
+            <p>
+                Email:
+                <a href="mailto:your-email@example.com">
+                    your-email@example.com
+                </a>
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Mary Joy Ramirez | My Personal Portfolio</p>
+    </footer>
+
+</body>
+</html>
